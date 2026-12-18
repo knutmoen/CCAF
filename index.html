@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Study for Claude Certified Architect – Foundations with a timed practice exam and practical course information.">
+  <title>Claude Certified Architect – Foundations | Study group</title>
+  <script src="./site.js"></script>
+  <link rel="stylesheet" href="./site.css">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <script src="./practice-exam-data.js" defer></script>
+  <script src="./overview.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html" aria-current="page"><span class="brand-mark">CCA-F</span><span><span class="brand-name">Claude Certified Architect</span><span class="brand-sub" data-i18n="group">Study group</span></span></a>
+      <nav class="site-nav" aria-label="Main navigation" data-i18n-label="navLabel"><a href="./index.html" aria-current="page" data-i18n="overview">Overview</a><a href="./practice-exam.html" data-i18n="examNav">Practice exam</a><a href="./resources.html" data-i18n="resources">Resources</a></nav>
+      <div class="preferences"><button id="language-toggle" class="icon-button" type="button" aria-label="Bytt til norsk">NO</button><button id="theme-toggle" class="icon-button" type="button" aria-label="Switch theme">☾</button></div>
+    </div>
+  </header>
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" data-i18n="heroEyebrow">ANTHROPIC · CERTIFICATION STUDY GROUP</span>
+        <h1 data-i18n="heroTitle">Build the knowledge.
+Think like an architect.</h1>
+        <p class="hero-description" data-i18n="heroDescription">Prepare for Claude Certified Architect – Foundations with a timed practice exam with source-linked explanations.</p>
+        <div class="actions"><a class="button primary" href="./practice-exam.html"><span data-i18n="examNav">Practice exam</span><span aria-hidden="true">→</span></a><a class="button secondary" href="#domains"><span data-i18n="explore">Explore the domains</span><span aria-hidden="true">↓</span></a></div>
+      </div>
+      <aside class="hero-aside">
+        <span class="eyebrow" data-i18n="foundations">FOUNDATIONS · CCAR-F</span>
+        <h2 data-i18n="studyFocus">The architecture around Claude</h2>
+        <p data-i18n="studyFocusBody">Agent loops. Well-designed tools. Reliable workflows. Practice the decisions behind production systems.</p>
+
+      </aside>
+    </div>
+  </div>
+  <main id="content" class="wrap">
+    <div class="overview-stats">
+      <div class="stat"><strong id="question-total">130</strong><span data-i18n="totalQuestions">Practice questions</span></div>
+      <div class="stat"><strong>5</strong><span data-i18n="fiveDomains">Study domains</span></div>
+      <div class="stat"><strong>100%</strong><span data-i18n="cited">Questions with sources</span></div>
+      <div class="stat"><strong>0</strong><span data-i18n="noAccount">Account needed to study</span></div>
+    </div>
+    <section class="section" id="domains" aria-labelledby="domains-title">
+      <div class="section-head"><div class="kicker" data-i18n="curriculum">THE STUDY MAP</div><h2 id="domains-title" data-i18n="domainsTitle">Five domains. One connected system.</h2><p data-i18n="domainsDescription">Focus your practice on the five Foundations domains and check the official guide before your exam.</p><a class="small" href="https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf" target="_blank" rel="noopener noreferrer" data-i18n="blueprint">Official exam guide ↗</a></div>
+      <div class="domain-grid" id="domain-grid">
+        <article class="domain-panel"><div class="domain-top"><span>DOMAIN 01</span><span class="weight">27%</span></div><h3>Agentic Architecture &amp; Orchestration</h3><p>Agent loops, workflow patterns, multi-agent systems, the Agent SDK, and sessions.</p><div class="domain-bottom"><span>37 questions</span><a href="./practice-exam.html?domain=1">Practice this domain →</a></div></article>
+        <article class="domain-panel"><div class="domain-top"><span>DOMAIN 02</span><span class="weight">18%</span></div><h3>Tool Design &amp; MCP Integration</h3><p>Tool schemas and descriptions, tool results, parallel calls, and MCP configuration.</p><div class="domain-bottom"><span>23 questions</span><a href="./practice-exam.html?domain=2">Practice this domain →</a></div></article>
+        <article class="domain-panel"><div class="domain-top"><span>DOMAIN 03</span><span class="weight">20%</span></div><h3>Claude Code Configuration &amp; Workflows</h3><p>Project memory, settings, skills, hooks, permissions, and CI.</p><div class="domain-bottom"><span>26 questions</span><a href="./practice-exam.html?domain=3">Practice this domain →</a></div></article>
+        <article class="domain-panel"><div class="domain-top"><span>DOMAIN 04</span><span class="weight">20%</span></div><h3>Prompt Engineering &amp; Structured Output</h3><p>Prompt design, structured outputs, evaluations, and batch processing.</p><div class="domain-bottom"><span>21 questions</span><a href="./practice-exam.html?domain=4">Practice this domain →</a></div></article>
+        <article class="domain-panel"><div class="domain-top"><span>DOMAIN 05</span><span class="weight">15%</span></div><h3>Context Management &amp; Reliability</h3><p>Context windows, compaction, citations, and error handling.</p><div class="domain-bottom"><span>23 questions</span><a href="./practice-exam.html?domain=5">Practice this domain →</a></div></article>
+      </div>
+    </section>
+    <section class="section notice practical" id="study-plan-nb" data-language="nb" hidden>
+      <h2>Studieplan og praktiske labber</h2>
+      <p>Tilpass tempoet: Start med eksamensguiden og en diagnostisk test. Arbeid deretter med agentarkitektur, verktøy og MCP, Claude Code, prompting og kontekst. Avslutt med repetisjon og en tidsbegrenset prøve.</p>
+      <p>Bruk <a href="https://aicertguides.com/learn">AI Cert Guides</a> til leksjoner og <a href="https://practice.cyberskill.world/practice/ccaf">CyberSkill</a> til oppgaver. Labbene kan skisseres uten API-tilgang; API-kall kan koste penger.</p>
+                    <details class="lab" id="lab1-nb">
+                        <summary>Uke 1 · Første API-flyt</summary>
+                        <div class="lab-content">
+                            <p><strong>Mål:</strong> Forstå meldinger, svar og hvordan kontekst sendes mellom kall.</p>
+                            <ol>
+                                <li>
+                                    Opprett et lite program med Anthropics SDK. Hent API-nøkkelen fra en miljøvariabel
+                                    og velg en modell som er tilgjengelig for kontoen.
+                                </li>
+                                <li>
+                                    Send en forespørsel som oppsummerer en kort tekst. Undersøk svarinnhold og
+                                    stoppårsak.
+                                </li>
+                                <li>
+                                    Legg til et nytt spørsmål og send nødvendig samtalehistorikk med neste kall.
+                                    Sammenlign med et kall uten historikk.
+                                </li>
+                                <li>
+                                    Beskriv hva som følger med i hvert kall og hva som skjer hvis historikken blir for
+                                    stor.
+                                </li>
+                            </ol>
+                            <p>
+                                <strong>Ferdig når:</strong> Du kan forklare forskjellen mellom modellens svar og
+                                applikasjonens ansvar for å vedlikeholde samtalen.
+                            </p>
+                        </div>
+                    </details>
+                    <details class="lab" id="lab2-nb">
+                        <summary>Uke 2 · Bygg en støtteagent</summary>
+                        <div class="lab-content">
+                            <p><strong>Mål:</strong> Lage en agentløkke med verktøy og en kontrollert overlevering.</p>
+                            <ol>
+                                <li>
+                                    Lag simulerte verktøy for kundeoppslag, ordreoppslag og overlevering til menneske.
+                                </li>
+                                <li>
+                                    La modellen velge verktøy, kjør forespurt verktøy i applikasjonen og returner
+                                    resultatet. Fortsett løkken til svaret er ferdig.
+                                </li>
+                                <li>
+                                    Legg til en simulert refusjon og håndhev en beløpsgrense i kode eller en hook før
+                                    handlingen utføres.
+                                </li>
+                                <li>
+                                    Test manglende kunde, verktøyfeil og forespørsel over grensen. Dokumenter hva som
+                                    skjer.
+                                </li>
+                            </ol>
+                            <p>
+                                <strong>Ferdig når:</strong> Du kan forklare hvorfor en forretningsregel må håndheves i
+                                kode, og hva som må med i en overlevering.
+                            </p>
+                        </div>
+                    </details>
+                    <details class="lab" id="lab3-nb">
+                        <summary>Uke 3 · Design en MCP-integrasjon</summary>
+                        <div class="lab-content">
+                            <p><strong>Mål:</strong> Lage forståelige verktøygrensesnitt.</p>
+                            <ol>
+                                <li>
+                                    Skisser eller bygg en lokal MCP-server med to verktøy: finn en ordre og hent
+                                    detaljer for en bestemt ordre.
+                                </li>
+                                <li>
+                                    Gi hvert verktøy et tydelig navn, en beskrivelse og et skjema for inndata. Beskriv
+                                    forskjellen mellom verktøyene.
+                                </li>
+                                <li>
+                                    Returner en forståelig feil når en ordre-ID mangler, og et eget svar når ordren ikke
+                                    finnes.
+                                </li>
+                                <li>
+                                    Test med en oppgave som krever først søk og deretter detaljoppslag. Gi agenten bare
+                                    de verktøyene den trenger.
+                                </li>
+                            </ol>
+                            <p>
+                                <strong>Ferdig når:</strong> Du kan forklare hvordan beskrivelse, skjema og feilrespons
+                                påvirker verktøyvalget.
+                            </p>
+                        </div>
+                    </details>
+                    <details class="lab" id="lab4-nb">
+                        <summary>Uke 4 · Sett opp et teamprosjekt</summary>
+                        <div class="lab-content">
+                            <p><strong>Mål:</strong> Gjøre Claude Code nyttig og forutsigbar for et team.</p>
+                            <ol>
+                                <li>
+                                    Opprett et lite testprosjekt og en <code>CLAUDE.md</code> med relevante
+                                    prosjektkommandoer og konvensjoner.
+                                </li>
+                                <li>Legg til en avgrenset regel eller skill og dokumenter når den skal gjelde.</li>
+                                <li>
+                                    Konfigurer en lokal MCP-server for prosjektet og undersøk hvilke verktøy som er
+                                    tilgjengelige.
+                                </li>
+                                <li>
+                                    Planlegg en endring før implementering. Skisser deretter hvordan en automatisert
+                                    kodegjennomgang kan kjøres i CI med passende tillatelser.
+                                </li>
+                            </ol>
+                            <p>
+                                <strong>Ferdig når:</strong> Du kan forklare forskjellen på prosjektinstruksjoner,
+                                avgrensede regler og verktøytilgang.
+                            </p>
+                        </div>
+                    </details>
+                    <details class="lab" id="lab5-nb">
+                        <summary>Uke 5 · Trekk ut og valider data</summary>
+                        <div class="lab-content">
+                            <p><strong>Mål:</strong> Produsere strukturerte data uten å skjule usikkerhet.</p>
+                            <ol>
+                                <li>
+                                    Lag ti korte testdokumenter med navn, dato og beløp. La noen felt mangle eller være
+                                    tvetydige.
+                                </li>
+                                <li>
+                                    Definer et JSON-skjema, og instruer modellen om å returnere ukjente verdier som
+                                    <code>null</code> der skjemaet tillater det.
+                                </li>
+                                <li>
+                                    Valider hvert resultat i kode. Test både ugyldig format og et gyldig, men faktisk
+                                    feil svar.
+                                </li>
+                                <li>
+                                    Lag en strategi for ny behandling ved valideringsfeil og for menneskelig kontroll
+                                    ved usikkerhet. Behold kildeinformasjon.
+                                </li>
+                            </ol>
+                            <p>
+                                <strong>Ferdig når:</strong> Du kan forklare hvorfor gyldig JSON ikke er det samme som
+                                korrekte data.
+                            </p>
+                        </div>
+                    </details>
+    </section>
+    <span id="practical"></span>
+    <section class="section notice practical" id="practical-nb" aria-labelledby="practical-title-nb" data-language="nb" hidden>
+      <h2 id="practical-title-nb">Praktisk informasjon</h2>
+      <p>Desember 2026: Anthropic oppdaterte Associate – Foundations, Developer – Foundations og Architect – Professional. Architect – Foundations var ikke med i denne oppdateringen. Bruk <a href="https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf">eksamensguiden</a> for gjeldende informasjon. <a href="https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794424056/Claude_certifications-Pearson_SSO_and_checkout.pdf">Se Anthropics kunngjøring</a>.</p>
+      <details><summary>Kurs + sertifisering · alternativ #2</summary><p>Følg Claude Partner Network Learning Path og fullfør disse kursene:</p><ul><li>Introduction to Agent Skills</li><li>Building with the Claude API</li><li>Introduction to Model Context Protocol</li><li>Claude Code in Action</li></ul><p>Forbered deg så til <strong>Claude Certified Architect – Foundations</strong>.</p><a href="./resources.html">Se kursressurser, eksamensguide og prøveeksamener →</a></details>
+    </section>
+    <section class="section notice practical" id="study-plan" data-language="en">
+      <h2>Study plan and practical labs</h2>
+      <p>Set your own pace: start with the exam guide and a diagnostic test. Then study agent architecture, tools and MCP, Claude Code, prompting and context. Finish with revision and a timed practice exam.</p>
+      <p>Use <a href="https://aicertguides.com/learn">AI Cert Guides</a> for lessons and <a href="https://practice.cyberskill.world/practice/ccaf">CyberSkill</a> for practice. You can sketch the labs without API access; API calls may incur costs.</p>
+      <details class="lab" id="lab1"><summary>Week 1 · Your first API workflow</summary><p><strong>Goal:</strong> Understand messages, responses and context across calls.</p><ol><li>Create a small program with the Anthropic SDK. Read the API key from an environment variable and choose an available model.</li><li>Ask it to summarize a short text and inspect the response and stop reason.</li><li>Ask a follow-up with the conversation history, then compare it with a call without history.</li><li>Describe what each request contains and what happens when the history becomes too large.</li></ol><p><strong>Done when:</strong> You can explain the difference between the model response and the application's responsibility for conversation history.</p></details>
+      <details class="lab" id="lab2"><summary>Week 2 · Build a support agent</summary><p><strong>Goal:</strong> Build an agent loop with tools and a controlled handoff.</p><ol><li>Create simulated customer lookup, order lookup and human handoff tools.</li><li>Let the model choose a tool, execute it, return the result and continue until the answer is complete.</li><li>Add a simulated refund and enforce an amount limit in code or a hook before the action.</li><li>Test a missing customer, tool failure and a request above the limit. Document the results.</li></ol><p><strong>Done when:</strong> You can explain why business rules need code enforcement and what a handoff must include.</p></details>
+      <details class="lab" id="lab3"><summary>Week 3 · Design an MCP integration</summary><p><strong>Goal:</strong> Create understandable tool interfaces.</p><ol><li>Sketch or build a local MCP server with tools to find an order and retrieve its details.</li><li>Give each tool a clear name, description and input schema; explain the difference.</li><li>Return distinct responses for a missing order ID and an order that does not exist.</li><li>Test a task requiring search followed by a detail lookup, giving the agent only the tools it needs.</li></ol><p><strong>Done when:</strong> You can explain how descriptions, schemas and errors affect tool selection.</p></details>
+      <details class="lab" id="lab4"><summary>Week 4 · Set up a team project</summary><p><strong>Goal:</strong> Make Claude Code useful and predictable for a team.</p><ol><li>Create a test project and a <code>CLAUDE.md</code> with relevant commands and conventions.</li><li>Add a scoped rule or skill and document when it applies.</li><li>Configure a local MCP server and inspect its tools.</li><li>Plan a change, then sketch an automated CI review with appropriate permissions.</li></ol><p><strong>Done when:</strong> You can explain project instructions, scoped rules and tool access.</p></details>
+      <details class="lab" id="lab5"><summary>Week 5 · Extract and validate data</summary><p><strong>Goal:</strong> Produce structured data without hiding uncertainty.</p><ol><li>Create ten short test documents with names, dates and amounts, including missing and ambiguous fields.</li><li>Define a JSON schema and instruct the model to return <code>null</code> for unknown values where allowed.</li><li>Validate results in code, testing invalid format and valid but incorrect data.</li><li>Plan retries for validation failures and human review for uncertainty. Retain source information.</li></ol><p><strong>Done when:</strong> You can explain why valid JSON does not guarantee correct data.</p></details>
+    </section>
+    <section class="section notice practical" id="practical-en" aria-labelledby="practical-title" data-language="en">
+      <h2 id="practical-title">Practical information</h2>
+      <p>December 2026: Anthropic updated Associate – Foundations, Developer – Foundations and Architect – Professional. Architect – Foundations was not included. Consult the <a href="https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946250/Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf">exam guide</a> for current information and <a href="https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794424056/Claude_certifications-Pearson_SSO_and_checkout.pdf">Anthropic's announcement</a>.</p>
+      <details><summary>Courses and certification · option #2</summary><p>Follow the Claude Partner Network Learning Path and complete these courses:</p><ul><li>Introduction to Agent Skills</li><li>Building with the Claude API</li><li>Introduction to Model Context Protocol</li><li>Claude Code in Action</li></ul><p>Then prepare for <strong>Claude Certified Architect – Foundations</strong>.</p><a href="./resources.html">See course resources, the exam guide and practice exams →</a></details>
+    </section>
+    <section class="section notice practical" data-language="nb" hidden><h2>Ukeplan</h2><ol><li><strong>Grunnlag og API.</strong> Ta AI Fluency og Claude 101, start Building with the Claude API, les eksamensguiden og ta diagnosetesten. Begynn område 1 og gjennomfør lab 1. <a href="https://aicertguides.com/learn/1-agentic-architecture">AI Cert Guides ↗</a></li><li><strong>Agenter og orkestrering.</strong> Fortsett API-kurset. Fullfør område 1, leksjon 1.1–1.7, om agentløkker, underagenter, hooks og sesjoner. Gjennomfør lab 2 og øv på område 1. <a href="https://aicertguides.com/learn/1-agentic-architecture">AI Cert Guides ↗</a></li><li><strong>Verktøy og MCP.</strong> Ta Introduction to Model Context Protocol. Fullfør område 2, leksjon 2.1–2.5, og gjennomfør lab 3. Øv på område 2. <a href="https://aicertguides.com/learn/2-tool-design-mcp">AI Cert Guides ↗</a></li><li><strong>Claude Code.</strong> Ta Claude Code in Action. Fullfør område 3, leksjon 3.1–3.6, og gjennomfør lab 4. Øv på område 3. <a href="https://aicertguides.com/learn/3-claude-code-config">AI Cert Guides ↗</a></li><li><strong>Strukturerte svar og kontekst.</strong> Fullfør API-kurset og område 4 og 5, leksjon 4.1–4.6 og 5.1–5.6. Se på batch, sesjoner og kilder. Gjennomfør lab 5 og øv på områdene. <a href="https://aicertguides.com/learn/4-prompt-engineering">AI Cert Guides ↗</a></li><li><strong>Repetisjon.</strong> Gå gjennom offisielle delmål og eksempelspørsmål, repeter svake temaer med oppslagsarkene, ta en tidsbegrenset prøve og gjennomgå svarene. Gjenta svake labber og kunnskapssjekken. <a href="https://aicertguides.com/learn/5-context-management">AI Cert Guides ↗</a></li></ol></section><section class="section notice practical" data-language="nb" hidden><h2>Læringsmål</h2><ol><li>Forklar agentløkken og verktøyresultater; fordel oppgaver og kontekst mellom agenter; håndhev regler med hooks og vurder overlevering.</li><li>Beskriv verktøy og parametere tydelig; forklar MCP-servere og ressurser; skill tomme resultater fra ulike feil.</li><li>Velg mellom CLAUDE.md, regler og personlige innstillinger; bruk skills, planmodus og tillatelser; planlegg kodegjennomgang i CI.</li><li>Skriv instruksjoner og eksempler for tvetydige tilfeller; utform JSON-skjemaer; skill strukturvalidering fra faktakontroll.</li><li>Overlever funn, kilder og begrensninger; håndter lang kontekst; synliggjør usikkerhet og vurder menneskelig kontroll.</li></ol></section><section class="section notice practical" data-language="nb" hidden><h2>Kan du forklare hvorfor?</h2><details><summary>En modell ber om et verktøykall. Hva gjør applikasjonen?</summary><p>Utfør verktøyet, send resultatet tilbake og fortsett løkken til modellen er ferdig eller en kontrollgrense stopper den.</p></details><details><summary>Hvorfor er ikke en prompt nok til å håndheve en refusjonsgrense?</summary><p>En kontroll i kode eller en hook kan blokkere handlingen før den utføres og sende saken til manuell behandling.</p></details><details><summary>Hva må en underagent få for å lage en rapport?</summary><p>Gi den funn, kilder og begrensninger eksplisitt; den har ikke automatisk tilgang til hele samtalen.</p></details><details><summary>Et gyldig JSON-svar inneholder feil dato. Er jobben ferdig?</summary><p>Nei. Skjemaet kontrollerer struktur og typer; faktainnholdet må kontrolleres separat.</p></details><details><summary>Når bør en sak overleveres til et menneske?</summary><p>Når myndighet mangler, en kontroll slår inn eller informasjonen er for usikker. Gi med fakta, kilder, forsøk og anbefalt neste steg.</p></details></section><section class="section notice practical" data-language="nb" hidden><h2>Siste sjekk</h2><div class="study-checklist"><label><input type="checkbox" data-study-check="0"> Jeg har lest målene og eksempelspørsmålene i eksamensguiden.</label><label><input type="checkbox" data-study-check="1"> Jeg kan forklare agentløkken, verktøyfeil og eskalering.</label><label><input type="checkbox" data-study-check="2"> Jeg kan sammenligne MCP, verktøybeskrivelser og tilgangsstyring.</label><label><input type="checkbox" data-study-check="3"> Jeg kan forklare Claude Code-konfigurasjon og CI-bruk.</label><label><input type="checkbox" data-study-check="4"> Jeg kan beskrive validering, usikkerhet og konteksthåndtering.</label></div><p>Avkrysningene lagres i denne nettleseren.</p></section>
+    <section class="section notice practical" data-language="en"><h2>Six-week plan</h2><ol><li><strong>Foundations and API.</strong> Take AI Fluency and Claude 101, start Building with the Claude API, read the exam guide and take the diagnostic. Begin domain 1 and complete lab 1. <a href="https://aicertguides.com/learn/1-agentic-architecture">AI Cert Guides ↗</a></li><li><strong>Agents and orchestration.</strong> Continue the API course. Complete domain 1, lessons 1.1–1.7, covering agent loops, subagents, hooks and sessions. Complete lab 2 and practise domain 1. <a href="https://aicertguides.com/learn/1-agentic-architecture">AI Cert Guides ↗</a></li><li><strong>Tools and MCP.</strong> Take Introduction to Model Context Protocol. Complete domain 2, lessons 2.1–2.5, and lab 3. Practise domain 2. <a href="https://aicertguides.com/learn/2-tool-design-mcp">AI Cert Guides ↗</a></li><li><strong>Claude Code.</strong> Take Claude Code in Action. Complete domain 3, lessons 3.1–3.6, and lab 4. Practise domain 3. <a href="https://aicertguides.com/learn/3-claude-code-config">AI Cert Guides ↗</a></li><li><strong>Structured output and context.</strong> Finish the API course and domains 4 and 5, lessons 4.1–4.6 and 5.1–5.6. Review batches, sessions and sources. Complete lab 5 and practise both domains. <a href="https://aicertguides.com/learn/4-prompt-engineering">AI Cert Guides ↗</a></li><li><strong>Review.</strong> Review the official objectives and sample questions, revisit weak topics with the reference sheets, take a timed practice test and review your answers. Repeat difficult labs and the knowledge check. <a href="https://aicertguides.com/learn/5-context-management">AI Cert Guides ↗</a></li></ol></section><section class="section notice practical" data-language="en"><h2>Learning objectives</h2><ol><li>Explain agent loops and tool results; delegate work and context; enforce rules with hooks and decide when to hand off.</li><li>Write clear tool descriptions and parameters; explain MCP servers and resources; distinguish empty results from different failures.</li><li>Choose between CLAUDE.md, scoped rules and personal settings; use skills, planning and permissions; plan CI code review.</li><li>Write instructions and examples for ambiguity; design JSON schemas; distinguish structural validation from factual checks.</li><li>Hand off findings, sources and limits; manage long context; surface uncertainty and decide when human review is needed.</li></ol></section><section class="section notice practical" data-language="en"><h2>Can you explain why?</h2><details><summary>The model requests a tool call. What does the application do?</summary><p>Run the tool, return its result and continue the loop until the model finishes or a control limit stops it.</p></details><details><summary>Why is a prompt alone insufficient to enforce a refund limit?</summary><p>A code check or hook can block the action before execution and send the case for human review.</p></details><details><summary>What does a subagent need to write a report?</summary><p>Explicitly provide findings, sources and constraints; it does not automatically receive the full conversation.</p></details><details><summary>A valid JSON response contains the wrong date. Is the job done?</summary><p>No. The schema checks structure and types; factual content needs separate verification.</p></details><details><summary>When should a case be handed to a person?</summary><p>When authority is missing, a control applies or information is too uncertain. Include facts, sources, attempts and the recommended next step.</p></details></section><section class="section notice practical" data-language="en"><h2>Final checklist</h2><div class="study-checklist"><label><input type="checkbox" data-study-check="0"> I have read the objectives and sample questions in the exam guide.</label><label><input type="checkbox" data-study-check="1"> I can explain the agent loop, tool errors and escalation.</label><label><input type="checkbox" data-study-check="2"> I can compare MCP, tool descriptions and access control.</label><label><input type="checkbox" data-study-check="3"> I can explain Claude Code configuration and CI use.</label><label><input type="checkbox" data-study-check="4"> I can describe validation, uncertainty and context management.</label></div><p>Your selections are saved in this browser.</p></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span data-i18n="footer">Independent study material. Not affiliated with or endorsed by Anthropic.</span><span data-i18n="footerNote">Your progress stays in this browser.</span></div></footer>
+</body>
+</html>
