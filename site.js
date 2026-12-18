@@ -164,15 +164,6 @@
     document.getElementById('language-toggle')?.addEventListener('click', () => {
       language = language === 'en' ? 'nb' : 'en'; storage.set('language', language); renderText(); document.dispatchEvent(new Event('cca:language'));
     });
-    const checks = document.querySelectorAll('[data-study-check]');
-    function updateChecks() {
-      for (const check of checks) check.checked = storage.get('study-check-' + check.dataset.studyCheck, false);
-    }
-    for (const check of checks) check.addEventListener('change', () => {
-      storage.set('study-check-' + check.dataset.studyCheck, check.checked);
-      updateChecks();
-    });
-    updateChecks();
     document.getElementById('theme-toggle')?.addEventListener('click', () => {
       theme = theme === 'dark' ? 'light' : 'dark'; storage.set('theme', theme); document.documentElement.dataset.theme = theme; renderText();
     });
