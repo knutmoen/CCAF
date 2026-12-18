@@ -19,7 +19,7 @@
   };
   const dictionary = {
     en: {
-      skip: 'Skip to content', group: 'Study group', overview: 'Overview', resources: 'Resources', practicalNav: 'Practical information',
+      coursesNav: 'Courses', skip: 'Skip to content', group: 'Study group', overview: 'Overview', resources: 'Resources', practicalNav: 'Practical information',
       language: 'Bytt til norsk', themeLight: 'Switch to light theme', themeDark: 'Switch to dark theme',
       footer: 'Independent study material. Not affiliated with or endorsed by Anthropic.', footerNote: 'Your progress stays in this browser.',
       heroEyebrow: 'ANTHROPIC · CERTIFICATION STUDY GROUP', heroTitle: 'Build the knowledge.\nThink like an architect.',
@@ -41,7 +41,7 @@
       storageBlocked: 'Browser storage is unavailable. You can study, but progress may be lost when this page closes.', cancel: 'Cancel', navLabel: 'Main navigation', themeLabel: 'Theme', languageLabel: 'Language'
     },
     nb: {
-      skip: 'Hopp til innhold', group: 'Studiegruppe', overview: 'Oversikt', resources: 'Lærestoff', practicalNav: 'Praktisk informasjon',
+      coursesNav: 'Kurs', skip: 'Hopp til innhold', group: 'Studiegruppe', overview: 'Oversikt', resources: 'Lærestoff', practicalNav: 'Praktisk informasjon',
       language: 'Switch to English', themeLight: 'Bytt til lyst tema', themeDark: 'Bytt til mørkt tema',
       footer: 'Uoffisielt studiemateriell. Ikke tilknyttet eller godkjent av Anthropic.', footerNote: 'Fremdriften din blir i denne nettleseren.',
       heroEyebrow: 'ANTHROPIC · STUDIEGRUPPE FOR SERTIFISERING', heroTitle: 'Bygg kunnskapen.\nTenk som en arkitekt.',
